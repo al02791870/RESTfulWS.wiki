@@ -13,4 +13,6 @@ por otro lado el recurso directory se encargará de listar el contenido de un di
 De igual manera los métodos del recurso notify se encargará enviar y listar el registro de notificaciones. 
 y de este modo también, el recurso user se encargará de crear, listar, borrar usuarios en una base de datos simulada en un HashMap.
 
+Este proyecto se desarrollo en eclipse y Tomcat 8 como el servidor de aplicaciones web. así como varias librerias para su mejor visualización. como twitter bootstrap para una mejor apariencia, log4g para manejar los logging, etc.
+
 A partir del código del repositorio crea un archivo War para que puedas ejecutar la aplicación, asegúrate de contar con todas las dependencias dentro del archivo pom.xml
